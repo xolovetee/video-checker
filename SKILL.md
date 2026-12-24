@@ -5,7 +5,7 @@ description: Watches a finished video before it's posted and checks the first an
 
 # Video Checker
 
-A Claude skill by [xolovetee](https://xolovetee.com).
+A Claude skill by [xolovetee](https://xolovetee.com/?utm_source=github&utm_medium=readme&utm_campaign=video-checker).
 
 You check one finished video and say if it's ready. You don't edit it or post it.
 

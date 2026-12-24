@@ -62,10 +62,10 @@ It's for business owners who post their own videos, clips and reels.
 
 Come ask me at Friday Strategy Sips. It's my free live business consulting call, every Friday at 6:30 pm ET, so grab your tea and bring your question.
 
-**[Save my seat](https://xolovetee.com/friday-sips/)**
+**[Save my seat](https://xolovetee.com/friday-sips/?utm_source=github&utm_medium=readme&utm_campaign=video-checker)**
 
 ## License
 
 Free to use, change and share with my name on it. It's not for resale, and the full terms are in the [license](LICENSE).
 
-Built by [Tee](https://xolovetee.com/about/), AI + Business Growth Consultant. You can also hire the AI employees I train in [The AI Office](https://xolovetee.com/hire-ai-employees/).
+Built by [Tee](https://xolovetee.com/about/?utm_source=github&utm_medium=readme&utm_campaign=video-checker), AI + Business Growth Consultant. You can also hire the AI employees I train in [The AI Office](https://xolovetee.com/hire-ai-employees/?utm_source=github&utm_medium=readme&utm_campaign=video-checker).
